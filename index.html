@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rahul | AI student and builder</title>
+<meta name="claude:search" content="Multi-page portfolio website for Rahul, a second-year AI and Data Engineering student at IIT Ropar. It shows his photo, IIT Ropar studies, projects, skills, GitHub and LinkedIn links, with an animated maze that solves itself. Smooth scrolling, light and dark themes, works on phones.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/brands.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/fontawesome.min.js"></script>
+</head>
+<body>
+<div id="bar"></div><div id="wipe"></div>
+<nav class="w"><a href="#home">Rahul</a><div><a href="#home">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#play-zone">Playground</a><a href="#contact">Contact</a><button id="mode" type="button">Dark</button></div></nav>
+<main>
+<div class="page" id="home"><section class="w hero on" style="display:grid">
+<div class="in" style="--i:0"><h1>Hi, I’m Rahul.</h1><div id="type"></div>
+<p>B.Tech student in Artificial Intelligence and Data Engineering at IIT Ropar, Punjab. I like building things from the ground up.</p>
+<a class="btn fill" href="#projects">See my projects</a><a class="btn" href="#contact">Say hello</a></div>
+<div class="in" style="--i:2"><div class="ring"><img src="profile.jpg" alt="Rahul"></div></div></section>
+<div class="marq" aria-hidden="true"><div><span>C++</span><span>AI</span><span>Data Engineering</span><span>Algorithms</span><span>Linux</span><span>Web</span><span>C++</span><span>AI</span><span>Data Engineering</span><span>Algorithms</span><span>Linux</span><span>Web</span></div></div><section class="w"><h2>At a glance</h2><div class="grid">
+<article class="p"><h3>Coordinator</h3><p>AeroModelling Club, IIT Ropar.</p></article>
+<article class="p"><h3>IIT Ropar</h3><p>B.Tech in AI and Data Engineering, second year.</p></article>
+<article class="p"><h3>Competitive coding</h3><p>Solving Codeforces problems in C++.</p></article></div></section>
+<section class="w"><h2>What I do</h2><div class="grid">
+<article class="p wide"><h3>Build software</h3><p>Web apps, dashboards and compilers.</p></article>
+<article class="p wide"><h3>Keep learning</h3><p>Machine learning, networking and self-hosting.</p></article></div>
+<p style="margin-top:36px"><a class="btn fill" href="#about">More about me</a></p></section>
+</div>
+<section class="w page" id="projects">
+<h2>Things I’m building</h2>
+<div class="grid">
+<article class="p big"><h3>Codeforces Metric Engine</h3><p>An analytics dashboard for Codeforces, built as a single HTML page on the Codeforces API, with a 1v1 compare arena.</p><small>HTML, JavaScript, MIT licence</small></article>
+<article class="p"><h3>Maze solver</h3><p>Reads a maze from a photo with computer vision, then finds a path through it with graph search.</p><small>In progress</small></article>
+<article class="p"><h3>Jack compiler</h3><p>A Jack-to-VM compiler and VM translator from the Nand2Tetris course.</p><small>C++, coursework</small></article>
+<article class="p"><h3>Social app</h3><p>Group and private chat with a feed for sharing images and video.</p><small>In progress</small></article>
+<article class="p"><h3>Jack Tetris</h3><p>Tetris written in Jack by a team of four. My part is the game logic and integration.</p><small>Team project</small></article>
+</div>
+</section>
+<section class="w page" id="about"><div class="about"><div class="in" style="--i:0"><h2>About me</h2><div class="line">
+<div><h3>IIT Ropar, Punjab</h3><p>B.Tech in Artificial Intelligence and Data Engineering, second year.</p></div>
+<div><h3>Position of responsibility</h3><p>Coordinator, AeroModelling Club, IIT Ropar.</p></div>
+<div><h3>What I build</h3><p>Compilers, web apps and tools for competitive programming.</p></div>
+<div><h3>What I’m learning</h3><p>Machine learning, networking, and self-hosting.</p></div></div></div>
+<div class="chips in" style="--i:2"><span>C++</span><span>Data structures</span><span>Algorithms</span><span>HTML and JavaScript</span><span>Linux</span><span>Computer systems</span><span>Machine learning (learning)</span><span>AeroModelling</span></div></div>
+</section>
+<section class="w page" id="play-zone"><h2 class="in" style="--i:0">Watch a maze solve itself</h2>
+<p class="in" style="--i:1">Breadth-first search explores the maze, then traces the shortest path.</p><br>
+<canvas class="in" style="--i:2" id="play" width="600" height="600" role="img" aria-label="A maze being solved"></canvas>
+<button class="btn fill" id="new">New maze</button></section>
+</main>
+<footer class="w page" id="contact">
+<h2>Got an idea? Let’s talk.</h2>
+<p class="lead">Projects, AeroModelling or competitive programming, I’m happy to hear from you.</p>
+<div class="links">
+<a class="p tile" href="https://www.linkedin.com/in/rahul-817554384/" target="_blank" rel="noopener"><b><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></b><h3>LinkedIn</h3><p>Send me a message</p></a>
+<a class="p tile" href="https://github.com/iam-rahul87" target="_blank" rel="noopener"><b><i class="fa-brands fa-github" aria-hidden="true"></i></b><h3>GitHub</h3><p>@iam-rahul87</p></a>
+</div>
+<p class="where">IIT Ropar, Punjab, India</p>
+<small>© 2026 Rahul</small>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
