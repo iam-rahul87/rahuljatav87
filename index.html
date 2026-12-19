@@ -1,3 +1,5 @@
+<!-- version - v.01
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -60,6 +62,134 @@
 </div>
 <p class="where">Indian Institute of Technology Ropar (Punjab) , India</p>
 <small>©All Rights Reserved, 2026 Rahul</small>
+</footer>
+<script src="script.js"></script>
+</body>
+</html> -->
+
+
+
+<!-- version - v.02 -->
+<!doctype html>
+<html lang="en" data-mode="auto" data-accent="violet">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rahul_</title>
+<link rel="icon" type="image/png" href="logo_img.png">
+<meta name="description" content="Portfolio of Rahul, second-year B.Tech student in AI and Data Engineering at IIT Ropar.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/brands.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/fontawesome.min.js"></script>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div id="glow" aria-hidden="true"></div>
+<div id="bar"></div>
+
+<header class="top">
+  <a class="logo" href="#home">Rahul</a>
+  <div class="ctl">
+    <button id="setBtn" class="round" type="button" aria-label="Open settings" aria-expanded="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></button>
+    <button id="menuBtn" class="round burger" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<nav id="menu" aria-label="Main menu" inert>
+  <a href="#home" style="--i:0">Home</a>
+  <a href="#projects" style="--i:1">Projects</a>
+  <a href="#about" style="--i:2">About</a>
+  <a href="#play-zone" style="--i:3">Playground</a>
+  <a href="#contact" style="--i:4">Contact</a>
+</nav>
+
+<div id="scrim"></div>
+<aside id="set" aria-label="Settings" inert>
+  <div class="sh"><h2>Settings</h2><button id="setX" class="round" type="button" aria-label="Close settings">✕</button></div>
+  <h3>Mode</h3>
+  <div class="seg" data-key="mode"><button data-v="light">Light</button><button data-v="dark">Dark</button><button data-v="auto">Auto</button></div>
+  <h3>Theme colour</h3>
+  <div class="sw" data-key="accent">
+    <button data-v="violet" style="--c:#6a4cff" aria-label="Violet"></button>
+    <button data-v="ocean" style="--c:#0a84d6" aria-label="Ocean"></button>
+    <button data-v="sunset" style="--c:#ff6a3d" aria-label="Sunset"></button>
+    <button data-v="forest" style="--c:#16a063" aria-label="Forest"></button>
+    <button data-v="rose" style="--c:#e0367a" aria-label="Rose"></button>
+  </div>
+  <h3>Motion</h3>
+  <label class="tg"><input type="checkbox" id="optMotion"><span></span>Animations</label>
+  <label class="tg"><input type="checkbox" id="optGlow"><span></span>Cursor glow</label>
+  <h3>Text size</h3>
+  <input type="range" id="optSize" min="90" max="125" step="5" aria-label="Text size">
+  <button id="reset" class="btn" type="button">Reset settings</button>
+</aside>
+
+<main>
+<section class="hero w" id="home">
+  <div class="rv" style="--i:0">
+    <h1>Hi, I’m Rahul.</h1>
+    <div id="type" aria-live="off"></div>
+    <p>B.Tech student in Artificial Intelligence and Data Engineering at IIT Ropar, Punjab. I like building things from the ground up.</p>
+    <a class="btn fill" href="#projects">See my projects</a><a class="btn" href="#contact">Say hello</a>
+  </div>
+  <div class="rv" style="--i:2"><div class="ring"><img src="profile.jpg" alt="Portrait of Rahul"></div></div>
+</section>
+
+<div class="marq" aria-hidden="true"><div><span>C++</span><span>AI</span><span>Data Engineering</span><span>Algorithms</span><span>Linux</span><span>Web</span><span>C++</span><span>AI</span><span>Data Engineering</span><span>Algorithms</span><span>Linux</span><span>Web</span></div></div>
+
+<section class="w">
+  <h2 class="rv">At a glance</h2>
+  <div class="grid">
+    <article class="p rv" style="--i:0"><h3>Coordinator</h3><p>AeroModelling Club, IIT Ropar.</p></article>
+    <article class="p rv" style="--i:1"><h3>IIT Ropar</h3><p>B.Tech in AI and Data Engineering, second year.</p></article>
+    <article class="p rv" style="--i:2"><h3>Competitive coding</h3><p>Solving Codeforces problems in C++.</p></article>
+    <article class="p wide rv" style="--i:0"><h3>Build software</h3><p>Web apps, dashboards and compilers.</p></article>
+    <article class="p wide rv" style="--i:1"><h3>Keep learning</h3><p>Machine learning, networking and self-hosting.</p></article>
+  </div>
+</section>
+
+<section class="w" id="projects">
+  <h2 class="rv">Things I’m building</h2>
+  <div class="grid">
+    <article class="p big rv"><h3>Codeforces Metric Engine</h3><p>An analytics dashboard for Codeforces, built as a single HTML page on the Codeforces API.</p><small>HTML, JavaScript, MIT licence</small></article>
+    <article class="p rv" style="--i:1"><h3>Maze solver</h3><p>Reads a maze from a photo with computer vision, then finds a path through it with graph search.</p><small>In progress</small></article>
+    <article class="p rv" style="--i:0"><h3>Jack compiler</h3><p>A Jack-to-VM compiler and VM translator from the Nand2Tetris course.</p><small>C++, coursework</small></article>
+    <article class="p rv" style="--i:1"><h3>SnapWall</h3><p>Group and private chat with a feed for sharing images and video.</p><small>In progress</small></article>
+    <article class="p rv" style="--i:2"><h3>Tetris</h3><p>Tetris written in Jack by a team. My part is the game logic and integration.</p><small>Team project</small></article>
+  </div>
+</section>
+
+<section class="w" id="about">
+  <h2 class="rv">About me</h2>
+  <div class="about">
+    <div class="line rv">
+      <div><h3>IIT Ropar, Punjab</h3><p>B.Tech in Artificial Intelligence and Data Engineering, second year.</p></div>
+      <div><h3>Position of responsibility</h3><p>Coordinator, AeroModelling Club, IIT Ropar.</p></div>
+      <div><h3>What I build</h3><p>Compilers, web apps and tools for competitive programming.</p></div>
+      <div><h3>What I’m learning</h3><p>Machine learning, networking, and self-hosting.</p></div>
+    </div>
+    <div class="chips rv" style="--i:2"><span>C++</span><span>Data structures</span><span>Algorithms</span><span>HTML and JavaScript</span><span>Linux</span><span>Computer systems</span><span>Machine learning (learning)</span><span>AeroModelling</span></div>
+  </div>
+</section>
+
+<section class="w" id="play-zone">
+  <h2 class="rv">Watch a maze solve itself</h2>
+  <p class="rv">Breadth-first search explores the maze, then traces the shortest path.</p>
+  <canvas id="play" class="rv" width="600" height="600" role="img" aria-label="A maze being solved"></canvas>
+  <button class="btn fill" id="new" type="button">New maze</button>
+</section>
+</main>
+
+<footer class="w" id="contact">
+  <h2 class="rv">Got an idea? Let’s talk.</h2>
+  <p class="lead rv">Projects, AeroModelling or competitive programming, I’m happy to hear from you.</p>
+  <div class="links">
+    <a class="p tile rv" href="https://www.linkedin.com/in/rahul-817554384/" target="_blank" rel="noopener"><b><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></b><h3>LinkedIn</h3><p>Send me a message</p></a>
+    <a class="p tile rv" style="--i:1" href="https://github.com/iam-rahul87" target="_blank" rel="noopener"><b><i class="fa-brands fa-github" aria-hidden="true"></i></b><h3>GitHub</h3><p>@iam-rahul87</p></a>
+  </div>
+  <p class="where">Indian Institute of Technology Ropar (Punjab), India</p>
+  <small>© All rights reserved, 2026 Rahul</small>
 </footer>
 <script src="script.js"></script>
 </body>
